@@ -21,7 +21,7 @@ function submitForm() {
     let event = document.getElementById("event").value;
     let address = document.getElementById("address").value;
     if (name == "" || email == "" || age == "" ||
-        phone == "" || dob == "" || gender == "" ||
+        phone == "" || gender == "" ||
         dept == "" || event == "" || address == "") {
         alert("Please fill all the details");
     }
