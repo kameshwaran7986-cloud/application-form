@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>STUDENT REGISTRATION</h1>
+    <!-- Login Page -->
+    <div id="login">
+        <h2>Login</h2>
+        Username:
+        <input type="text" id="username">
+        Password:
+        <input type="password" id="password">
+        <button onclick="login()">Login</button>
+        <p id="msg"></p>
+    </div>
+    <!-- Registration Form -->
+    <div id="register" style="display:none;">
+        <h2>Registration Form</h2>
+        Student Name:
+        <input type="text" id="name">
+        Email:
+        <input type="email" id="email">
+        Age:
+        <input type="number" id="age">
+        Phone:
+        <input type="text" id="phone">
+        Gender:
+        <select id="gender">
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+        Department:
+        <select id="dept">
+            <option value="">Select Department</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>IT</option>
+            <option>EEE</option>
+        </select>
+        Event:
+        <select id="event">
+            <option value="">Select Event</option>
+            <option>Technical</option>
+            <option>Non-Technical</option>
+            <option>Workshop</option>
+        </select>
+        Address:
+        <textarea id="address"></textarea>
+        <button onclick="submitForm()">Submit</button>
+        <p id="result"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
